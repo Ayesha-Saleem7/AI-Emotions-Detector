@@ -1,0 +1,14 @@
+[project]
+name = "aish-streamlit"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "streamlit>=1.52.1",
+]
+
+[tool.uv.workspace]
+members = [
+    "main",
+]
